@@ -1,0 +1,27 @@
+sky:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    host: localhost
+    port: 3306
+    database: sky_take_out
+    username: root
+    password: 20020927cc
+  minio:
+    endpoint: https://objectstorageapi.hzh.sealos.run
+    access-key-id: m9qjtcm0
+    access-key-secret: mzp9spgtk9m6rds9
+    bucket-name: m9qjtcm0-cc
+  redis:
+    host: localhost
+    port: 6379
+    database: 0
+  wechat:
+    appid: wx173714bb0f5615ad
+    secret: 1f8b3bc8063c9221890d5d8b0eaf1adb
+    mchid:
+    mchSerialNo:
+    privateKeyFilePath:
+    apiV3Key:
+    weChatPayCertFilePath: 0
+    notifyUrl: 0
+    refundNotifyUrl: 0
